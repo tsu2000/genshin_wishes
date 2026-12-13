@@ -1,12 +1,29 @@
 # 🎰 Genshin Impact WishStats
 
-**Link to Web App 👉**: [HERE](<https://gi-wish.streamlit.app>)
+**👉 [Try the web app](https://gi-wish.streamlit.app)**
 
-![Cumulative Probability](https://github.com/user-attachments/assets/81bf1d0f-2d1d-4368-8b0d-d1373e5371a9)
+<img width="1921" height="1080" alt="wish" src="https://github.com/user-attachments/assets/8e1251de-6546-4e3c-b080-610e3838432c" />
 
-<br>**Genshin Impact WishStats** is an interactive Streamlit app that visualises the probability system behind Genshin Impact’s gacha mechanics. It models drop rates and pity behaviour for 4★ and 5★ characters or weapons based on theoretical probabilities and user-defined inputs. The app provides a statistical breakdown of how many wishes it may take to pull 5★ characters or weapons, on average.
+**Genshin Impact WishStats** is an interactive Streamlit app that shows how Genshin Impact's wish and pity system works. See your odds at any pity count and simulate what your saved wishes might get you.
 
-### Why use it?
-- Understand how Genshin Impact's 5★ and 4★ pity system works through simple and interactive simulations
-- Visualise expected pull outcomes with data visualisations
-- Estimate your odds and plan pulls based on your current 5★ pity and banner type
+## Features
+
+- **🎲 5★ Wish System Overview:** interactive charts of the per-pull rate, cumulative probability and first-5★ distribution for character and weapon banners
+- **🕹️ Drop Rate Simulator:** enter your wishes, current 4★ and 5★ pity and banner type to see the likely mix of 3★, 4★ and 5★ drops
+
+## Run locally
+
+Requires Python 3.12 or newer.
+
+```bash
+git clone https://github.com/tsu2000/genshin_wishes
+cd genshin_wishes
+pip install -r requirements.txt
+streamlit run 1_*.py
+```
+
+On Windows PowerShell, replace the last command with `streamlit run (Get-Item 1_*.py).Name`.
+
+## Disclaimer
+
+This is an unofficial fan project, not affiliated with HoYoverse. All probabilities are estimates based on community models.
