@@ -1,18 +1,16 @@
 import streamlit as st
-import io
-import requests
+
+from pathlib import Path
 
 from streamlit_extras.badges import badge
-from PIL import Image
+
+IMAGES = Path(__file__).resolve().parent / 'images'
 
 def main():
     col1, col2, col3 = st.columns([0.045, 0.27, 0.035])
     
     with col1:
-        url = 'https://github.com/tsu2000/genshin_wishes/raw/main/images/Genshin_Impact.png'
-        response = requests.get(url)
-        img = Image.open(io.BytesIO(response.content))
-        st.image(img, output_format = 'png')
+        st.image(str(IMAGES / 'Genshin_Impact.png'))
 
     with col2:
         st.title('Genshin Impact WishStats')
@@ -20,7 +18,7 @@ def main():
     with col3:
         badge(type = 'github', name = 'tsu2000/genshin_wishes', url = 'https://github.com/tsu2000/genshin_wishes')
 
-    st.markdown("### 🏠 &nbsp; Visualising Genshin Impact's Wish & Pity System")
+    st.markdown("### 🏠 Visualising Genshin Impact's Wish & Pity System")
     st.markdown("An interactive Streamlit app that explores the drop rates and pity mechanics behind Genshin Impact's wish system. Use the sidebar to get started.")
 
     st.markdown('---')
@@ -31,8 +29,8 @@ def main():
 
     st.markdown('---')
 
-    st.markdown('***Disclaimer**: This app is not affiliated with HoYoVerse or Genshin Impact. All figures are estimates. For actual wish history and official tools, visit [**Wish Counter**](https://paimon.moe/wish).*')
+    st.markdown('***Disclaimer**: This app is not affiliated with HoYoVerse or Genshin Impact. All figures are theoretical estimates. For a more detailed insight into your own personal wish history, please visit [**Wish Counter**](https://paimon.moe/wish).*')
 
 if __name__ == "__main__":
-    st.set_page_config(page_title = 'Genshin Impact WishStats', page_icon = '🏠')
+    st.set_page_config(page_title = 'Genshin Impact WishStats', page_icon = 'images/favicon.ico')
     main()
