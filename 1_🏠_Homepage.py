@@ -21,6 +21,8 @@ def main():
     st.markdown("### 🏠 Visualising Genshin Impact's Wish & Pity System")
     st.markdown("An interactive Streamlit app that explores the drop rates and pity mechanics behind Genshin Impact's wish system. Use the sidebar to get started.")
 
+    st.image(str(IMAGES / 'wish.png'))
+
     st.markdown('---')
 
     st.markdown('#### Current Features:')
